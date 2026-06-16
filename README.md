@@ -16,3 +16,5 @@
   - Bundle the current state into an archive named `attendance_tracker_{input}_archive.tar.gz`
   - Delete the incomplete directory
   - Exit cleanly
+## Here is video walkthrough
+https://www.loom.com/share/4c95f48235304c99bbe3c74afae7d01a
